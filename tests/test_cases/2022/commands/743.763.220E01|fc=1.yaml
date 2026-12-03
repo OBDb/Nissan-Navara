@@ -1,0 +1,14 @@
+command_id: 743.763.220E01|fc=1
+test_cases:
+- expected_values:
+    NAVARA_ODO_0E01: 59859
+  response: 76306620E0100E9D3
+- expected_values:
+    NAVARA_ODO_0E01: 61695
+  response: 76306620E0100F0FF
+- expected_values:
+    NAVARA_ODO_0E01: 61696
+  response: 76306620E0100F100
+- expected_values:
+    NAVARA_ODO_0E01: 62028
+  response: 76306620E0100F24C

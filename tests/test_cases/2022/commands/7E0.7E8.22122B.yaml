@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22122B
+test_cases:
+- expected_values:
+    NAVARA_7E0_122B_RAW: 30000
+  response: 7E80562122B7530
