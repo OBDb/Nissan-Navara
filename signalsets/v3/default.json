@@ -61,9 +61,49 @@
   "signals": [
     {"id": "NAVARA_METER_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Speedometer speed", "suggestedMetric": "speed"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "122A"}, "freq": 1, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "milligramsPerStroke" }, "name": "Air mass per stroke"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "122B"}, "freq": 30, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "NAVARA_7E0_122B_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 122B, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "3006"}, "freq": 5, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_EGR_T", "path": "Emissions", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Exhaust gas recirculation temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "300A"}, "freq": 5, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_BARO", "path": "Engine", "fmt": { "len": 8, "max": 19.59, "mul": 121, "div": 1575, "unit": "psi" }, "name": "Ambient pressure", "suggestedMetric": "barometricPressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "3024"}, "freq": 1, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_EXH_P", "path": "Emissions", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "kilopascal" }, "name": "Exhaust pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "3040"}, "freq": 5, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "3058"}, "freq": 1, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_ALT_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 127.5, "div": 2, "nullmax": 100.5, "unit": "percent" }, "name": "Alternator duty cycle"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "8820"}, "freq": 1, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_MAP", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilopascal" }, "name": "Manifold absolute pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "8861"}, "freq": 3600, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_OIL_DILUTION", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 650, "nullmax": 100.0015384615, "unit": "percent" }, "name": "Engine oil dilution"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "88C8"}, "freq": 30, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_DPF_SOOT", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "scalar" }, "name": "Diesel particulate filter soot mass", "description": "In grams."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "C020"}, "freq": 1, "filter": { "from": 2014 },
+  "signals": [
+    {"id": "NAVARA_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 65535, "unit": "bars" }, "name": "Fuel rail pressure"}
   ]}
 ]
 }
